@@ -2,11 +2,15 @@
 ## WEEK 4 – BLACK-BOX PENETRATION TESTING REPORT
 
 **Intern:** Zulfa Mahmoud Idd
+
 **Program:** Networkwalks Cybersecurity Internship
+
 **Batch:** B084
+
 **Assessment Type:** Black-Box Penetration Testing
+
 **Target:** medirozahospital.com
-**Duration:** 5 Days
+
 **Purpose:** Educational and Authorized Security Assessment
 
 ---
