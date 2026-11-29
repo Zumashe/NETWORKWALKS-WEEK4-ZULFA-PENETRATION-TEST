@@ -185,15 +185,14 @@ That led me back to `/old/`, which I'd already flagged during recon but hadn't f
 
 The backup file itself even warns about what it contains, right in its own comments:
 
-![DB Backup Header](medirozadbbackup1.png)
 
 And it delivers on that warning — a full staff table with salaries and national IDs:
 
-![Staff Table Data](medirozadbbackup2.png)
+
 
 ...and the hospital's shareholder register:
 
-![Shareholders Table Data](medirozadbbackup3.png)
+
 
 **Why it matters:** This is, by far, the most damaging finding in the engagement. It required zero authentication, zero exploitation skill beyond knowing where to look, and it exposed sensitive personal and financial data for 30 real employees plus the hospital's ownership structure.
 
